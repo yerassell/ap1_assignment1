@@ -5,18 +5,16 @@ import (
 	"fmt"
 	"os"
 	"strings"
+
+	"github.com/yerassell/ap1_assignment1/library"
 )
 
 func main() {
 	scanner := bufio.NewScanner(os.Stdin)
 
 	for {
-		fmt.Println("=== Menu ===")
-		fmt.Print("1. Library   ")
-		fmt.Print("2. Shapes   ")
-		fmt.Print("3. Company   ")
-		fmt.Print("4. Bank   ")
-		fmt.Println("0. Exit   ")
+		fmt.Println("\n=== Menu ===")
+		fmt.Println("1. Library   2. Shapes   3. Company   4. Bank   0. Exit")
 		fmt.Print("> ")
 
 		if !scanner.Scan() {
@@ -26,7 +24,7 @@ func main() {
 
 		switch choice {
 		case "1":
-			fmt.Println("Library: not implemented yet")
+			library.RunMenu(scanner)
 		case "2":
 			fmt.Println("Shapes: not implemented yet")
 		case "3":
