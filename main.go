@@ -7,6 +7,7 @@ import (
 	"strings"
 
 	"github.com/yerassell/ap1_assignment1/library"
+	"github.com/yerassell/ap1_assignment1/shapes"
 )
 
 func main() {
@@ -26,7 +27,7 @@ func main() {
 		case "1":
 			library.RunMenu(scanner)
 		case "2":
-			fmt.Println("Shapes: not implemented yet")
+			shapes.RunMenu()
 		case "3":
 			fmt.Println("Company: not implemented yet")
 		case "4":

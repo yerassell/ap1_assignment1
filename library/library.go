@@ -29,6 +29,11 @@ func (l *Library) AddBook(b Book) error {
 	return nil
 }
 
+func (l *Library) HasBook(id string) bool {
+	_, ok := l.books[id]
+	return ok
+}
+
 func (l *Library) BorrowBook(id string) error {
 	book, ok := l.books[id]
 	if !ok {
@@ -84,6 +89,10 @@ func RunMenu(scanner *bufio.Scanner) {
 				return
 			}
 			id := strings.TrimSpace(scanner.Text())
+			if lib.HasBook(id) {
+				fmt.Printf("Error: book with ID %s already exists\n", id)
+				continue
+			}
 			fmt.Print("Title: ")
 			if !scanner.Scan() {
 				return
