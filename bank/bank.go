@@ -34,7 +34,7 @@ func (b *BankAccount) Withdraw(amount float64) error {
 		return fmt.Errorf("withrawal amount must be greater than 0")
 	}
 	if amount > b.Balance {
-		return fmt.Errorf("withrawal amount must not be more than the balance")
+		return fmt.Errorf("insufficient balance. Balance : %.2f\n", b.Balance)
 	}
 	b.Balance -= amount
 	b.Transactions = append(b.Transactions, Transaction{Type: "Withrawal", Amount: amount, BalanceAfter: b.Balance})
@@ -90,7 +90,7 @@ func RunMenu(scanner *bufio.Scanner) {
 			if err := account.Deposit(amount); err != nil {
 				fmt.Println("Error:", err)
 			} else {
-				fmt.Printf("Successful deposit %.2f. New balance: %.2f\n", amount, account.GetBalance())
+				fmt.Printf("Successful deposit %.2f. Balance: %.2f\n", amount, account.GetBalance())
 			}
 
 		case "2":
@@ -106,7 +106,7 @@ func RunMenu(scanner *bufio.Scanner) {
 			if err := account.Withdraw(amount); err != nil {
 				fmt.Println("Error:", err)
 			} else {
-				fmt.Printf("Successful withdraw %.2f. New balance: %.2f\n", amount, account.GetBalance())
+				fmt.Printf("Successful withdraw %.2f. Balance: %.2f\n", amount, account.GetBalance())
 			}
 
 		case "3":
