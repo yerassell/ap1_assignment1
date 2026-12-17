@@ -6,6 +6,7 @@ import (
 	"os"
 	"strings"
 
+	"github.com/yerassell/ap1_assignment1/company"
 	"github.com/yerassell/ap1_assignment1/library"
 	"github.com/yerassell/ap1_assignment1/shapes"
 )
@@ -29,7 +30,7 @@ func main() {
 		case "2":
 			shapes.RunMenu()
 		case "3":
-			fmt.Println("Company: not implemented yet")
+			company.RunMenu(scanner)
 		case "4":
 			fmt.Println("Bank: not implemented yet")
 		case "0":
