@@ -46,7 +46,7 @@ Name: John
 Mountly salary: 200000
 Employee added.
 > 3
-Full time Employe, ID: 1. Name: John, Monthly salary: 200000.00
+Full time Employee, ID: 1. Name: John, Monthly salary: 200000.00
 > 0
 ```
 

@@ -25,11 +25,11 @@ type PartTimeEmployee struct {
 }
 
 func (f FullTimeEmployee) GetDetails() string {
-	return fmt.Sprintf("Full time Employe, ID: %d. Name: %s, Monthly salary: %.2f", f.ID, f.Name, f.MonthlySalary)
+	return fmt.Sprintf("Full time Employee, ID: %d. Name: %s, Monthly salary: %.2f", f.ID, f.Name, f.MonthlySalary)
 }
 
 func (p PartTimeEmployee) GetDetails() string {
-	return fmt.Sprintf("Part time Employe, ID: %d. Name: %s, Hourly rate: %.2f, Hours worked: %.2f", p.ID, p.Name, p.HourlyRate, p.HourlyRate)
+	return fmt.Sprintf("Part time Employee, ID: %d. Name: %s, Hourly rate: %.2f, Hours worked: %.2f", p.ID, p.Name, p.HourlyRate, p.HourlyRate)
 }
 
 type Company struct {
